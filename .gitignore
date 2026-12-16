@@ -1,0 +1,5 @@
+﻿bin/
+obj/
+# 1.7 GB 权重不入库：见 test-data/MODEL-DOWNLOAD.md（hf-mirror 直链，含 sha256）
+models/Xiaomi-OCR-0/model.safetensors
+models/Xiaomi-OCR-0/model.safetensors.*

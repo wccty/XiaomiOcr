@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>XiaomiOcr.Web</RootNamespace>
+    <AssemblyName>XiaomiOcr.Web</AssemblyName>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <!-- mock-inference 是独立的测试替身项目，不能混进主项目编译 -->
+  <ItemGroup>
+    <Compile Remove="mock-inference/**" />
+    <Content Remove="mock-inference/**" />
+    <None Remove="mock-inference/**" />
+    <EmbeddedResource Remove="mock-inference/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
